@@ -7,7 +7,7 @@
      -  One that will be used for uploading your unoptimized files to S3.
      -  The other that will be the destination bucket ie. the bucket where you want your optimized files to be stored.
 2. Download the package 'imgPackage' from this repo and unzip it.
-3. After unzip, find and open the file 'imgtinify'. Replace the variable `destination_bucket` with your bucket name you created earlier. Ensure not to add/remove unintended spaces as you may leave the script unexecutable.
+3. After unzip, find and open the file 'imgtinify'. Replace the value of the variables `destination_bucket` with your bucket name you created earlier, and `tinify.key` with your _key_ (maintain quotes for both values). Ensure not to add/remove unintended spaces as you may leave the script unexecutable.
 4. Re-zip the file as before.
 5. Head to AWS IAM at the AWS console. (if you already have an IAM role that has full S3 access then skip to step 7)
 6. Create a new role and attach the policy having full S3 access to it.
